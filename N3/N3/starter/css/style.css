@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, san-serif;
+    color: #222222;
+    line-height: 1.5;
+}
+
+h1, h2 {color: #1b4f72;
+}
+h1 {
+    font-weight: 700;
+}
+
+section > ul > li {
+    color: rgb(27, 79, 114);
+    font-weight: 700;
+    
+}
+
+section > ul > li li {
+    color: rgb(61, 61, 61);
+    font-weight: 400;
+}
+
+h1, h2 {
+    font-family: Tahoma, sans-serif;
+    color:#1b4f72;
+}
+
+.schedule > li {
+    font-weight: 700;
+    color: #1b4f72;
+}
+
+.schedule ul li {
+  font-weight: 400;
+  color: #3d3d3d;
+}
